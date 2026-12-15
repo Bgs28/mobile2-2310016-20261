@@ -1,7 +1,7 @@
 import { getAuthSession, UserData } from "@/services/authService";
 import { homeStyles } from "@/styles/homeStyles";
 import { Ionicons } from "@expo/vector-icons";
-import { router, useFocusEffect } from "expo-router";
+import { Href, router, useFocusEffect } from "expo-router";
 import { Alert, ScrollView, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useCallback, useState } from "react";
@@ -19,7 +19,7 @@ export default function HomeScreen() {
 
   const handleMenuPress = (menuName: string, targetRoute?: string) => {
     if (targetRoute) {
-      router.push(targetRoute as never);
+      router.push(targetRoute as Href);
     } else {
       Alert.alert(
         menuName,
@@ -75,7 +75,7 @@ export default function HomeScreen() {
             <TouchableOpacity
               style={homeStyles.menuItem}
               activeOpacity={0.75}
-              onPress={() => handleMenuPress("Pelanggan")}
+              onPress={() => handleMenuPress("Pelanggan", "/pelanggan")}
             >
               <View
                 style={[homeStyles.menuIconWrapper, homeStyles.iconBgGreen]}
@@ -88,7 +88,7 @@ export default function HomeScreen() {
             <TouchableOpacity
               style={homeStyles.menuItem}
               activeOpacity={0.75}
-              onPress={() => handleMenuPress("Supplier")}
+              onPress={() => handleMenuPress("Supplier", "/supplier")}
             >
               <View
                 style={[homeStyles.menuIconWrapper, homeStyles.iconBgAmber]}

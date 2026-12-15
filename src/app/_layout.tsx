@@ -25,6 +25,21 @@ export default function RootLayout() {
           headerShadowVisible: false,
         }}
       />
+      <Stack.Screen
+        name="pelanggan"
+        options={{
+          headerShown: false,
+          gestureEnabled: true,
+        }}
+      />
+
+      <Stack.Screen
+        name="supplier"
+        options={{
+          headerShown: false,
+          gestureEnabled: true,
+        }}
+      />
     </Stack>
   );
 }
