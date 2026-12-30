@@ -26,6 +26,7 @@ export default function SupplierFormScreen() {
   const [token, setToken] = useState<string | null>(null);
   const [kode, setKode] = useState("");
   const [nama, setNama] = useState("");
+  const [namaKontak, setNamaKontak] = useState("");
   const [hp, sethp] = useState("");
   const [alamat, setAlamat] = useState("");
   const [email, setEmail] = useState("");
@@ -48,6 +49,7 @@ export default function SupplierFormScreen() {
           if (item) {
             setKode(item.kode_supplier);
             setNama(item.nama_supplier);
+            setNamaKontak(item.nama_kontak);
             sethp(item.no_hp ?? "");
             setAlamat(item.alamat ?? "");
             setEmail(item.email ?? "");
@@ -76,6 +78,7 @@ export default function SupplierFormScreen() {
       const payload = {
         kode_supplier: kode.trim(),
         nama_supplier: nama.trim(),
+        nama_kontak: namaKontak.trim(),
         no_hp: hp.trim() || undefined,
         alamat: alamat.trim() || undefined,
         email: email.trim() || undefined,
@@ -132,6 +135,17 @@ export default function SupplierFormScreen() {
           value={nama}
           onChangeText={setNama}
           placeholder="Nama perusahaan / toko"
+          placeholderTextColor="#9ca3af"
+        />
+      </View>
+
+      <View style={styles.field}>
+        <Text style={styles.label}>Nama Kontak</Text>
+        <TextInput
+          style={styles.input}
+          value={namaKontak}
+          onChangeText={setNamaKontak}
+          placeholder="Nama kontak supplier"
           placeholderTextColor="#9ca3af"
         />
       </View>

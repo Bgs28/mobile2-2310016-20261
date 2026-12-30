@@ -1,8 +1,8 @@
 // Ganti alamat IP dengan IPv4 laptop
 // export const API_BASE_URL = "http://localhost:8000/api/";
-export const API_BASE_URL = "http://192.168.110.112:8000/api"; // hotspot HP
+export const API_BASE_URL = "http://192.168.202.112:8000/api"; // hotspot HP
 // export const API_BASE_URL = "https://laravel-2310016-20261.wasmer.app/api"; //deploy
-// export const API_BASE_URL = "http://192.168.1.68:8000/api"; //Labor jayanusa
+// export const API_BASE_URL = "http://192.168.1.9:8000/api"; //Labor jayanusa
 // export const API_BASE_URL = "http://192.168.1.24:8000/api"; // random wifi
 
 export const API_ORIGIN = API_BASE_URL.replace(/\/api\/?$/, "").replace(
@@ -26,6 +26,9 @@ export const API_ENDPOINTS = {
 
   PELANGGAN: `${API_BASE_URL}/pelanggan`,
   SUPPLIER: `${API_BASE_URL}/supplier`,
+
+  BARANG_MASUK: `${API_BASE_URL}/barang-masuk`,
+  BARANG_MASUK_REFERENSI: `${API_BASE_URL}/barang-masuk/referensi`,
 
   LOGOUT: `${API_BASE_URL}/logout`,
 };

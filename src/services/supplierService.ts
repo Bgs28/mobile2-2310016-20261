@@ -4,6 +4,7 @@ export interface SupplierData {
   id: number;
   kode_supplier: string;
   nama_supplier: string;
+  nama_kontak: string;
   no_hp: string | null;
   alamat: string | null;
   email: string | null;
@@ -12,6 +13,7 @@ export interface SupplierData {
 export interface SupplierPayload {
   kode_supplier: string;
   nama_supplier: string;
+  nama_kontak: string;
   no_hp?: string;
   alamat?: string;
   email?: string;

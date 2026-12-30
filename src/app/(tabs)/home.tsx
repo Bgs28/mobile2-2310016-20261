@@ -101,7 +101,7 @@ export default function HomeScreen() {
             <TouchableOpacity
               style={homeStyles.menuItem}
               activeOpacity={0.75}
-              onPress={() => handleMenuPress("Barang Masuk")}
+              onPress={() => handleMenuPress("Barang Masuk", "/barang-masuk")}
             >
               <View style={[homeStyles.menuIconWrapper, homeStyles.iconBgTeal]}>
                 <Ionicons name="download" size={26} color="#0D9488" />

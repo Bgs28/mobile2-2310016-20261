@@ -40,6 +40,34 @@ export default function RootLayout() {
           gestureEnabled: true,
         }}
       />
+
+      <Stack.Screen
+        name="barang-masuk"
+        options={{
+          title: "Transaksi Barang Masuk",
+          headerStyle: { backgroundColor: "#FFFFFF" },
+          headerTintColor: "#0F172A",
+          headerShadowVisible: false,
+        }}
+      />
+      <Stack.Screen
+        name="barang-masuk-form"
+        options={{
+          title: "Catat Barang Masuk",
+          headerStyle: { backgroundColor: "#FFFFFF" },
+          headerTintColor: "#0F172A",
+          headerShadowVisible: false,
+        }}
+      />
+      <Stack.Screen
+        name="barang-masuk-detail"
+        options={{
+          title: "Detail Faktur Masuk",
+          headerStyle: { backgroundColor: "#FFFFFF" },
+          headerTintColor: "#0F172A",
+          headerShadowVisible: false,
+        }}
+      />
     </Stack>
   );
 }

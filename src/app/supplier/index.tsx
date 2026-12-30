@@ -128,6 +128,7 @@ export default function SupplierListScreen() {
               <View style={{ flex: 1 }}>
                 <Text style={styles.cardTitle}>{item.nama_supplier}</Text>
                 <Text style={styles.cardSub}>{item.kode_supplier}</Text>
+                <Text style={styles.cardSub}>{item.nama_kontak}</Text>
                 {!!item.no_hp && (
                   <Text style={styles.cardInfo}>📞 {item.no_hp}</Text>
                 )}
